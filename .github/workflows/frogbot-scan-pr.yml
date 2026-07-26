@@ -36,7 +36,6 @@ jobs:
       - uses: jfrog/frogbot@v2
         with:
           oidc-provider-name: jfrog-github-oidc
-          oidc-audience: jfrog-github
         env:
           JFROG_CLI_LOG_LEVEL: DEBUG
           # [Mandatory if the two conditions below are met]
